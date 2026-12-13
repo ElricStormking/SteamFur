@@ -1,0 +1,12 @@
+{
+  "name": "steam-and-fur",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint",
+    "dev:terrain-sandbox": "pnpm --filter @steam-and-fur/terrain-sandbox dev"
+  }
+}

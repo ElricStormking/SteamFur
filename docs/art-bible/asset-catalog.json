@@ -1,0 +1,125 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-13",
+  "assets": [
+    {
+      "id": "AB-01",
+      "path": "art-bible-assets/AB-01_character-style.png",
+      "status": "REFERENCE",
+      "domain": "characters",
+      "notes": "Master 2.2-head animal humanoid proportions, expressions, and Muramasa texture swatches. Ignore top-left older fortress background."
+    },
+    {
+      "id": "AB-02",
+      "path": "art-bible-assets/AB-02_grassland-travel.png",
+      "status": "SUPERSEDED_BY_AB-02v5",
+      "domain": "travel-grassland",
+      "notes": "Original v1.0 grassland travel benchmark. Superseded on fortress prow/dock/proportion by AB-02v5_grassland_travel_final.png; palette and brushwork remain valid."
+    },
+    {
+      "id": "AB-03",
+      "path": "art-bible-assets/AB-03_panda-fortress-blueprint.png",
+      "status": "REFERENCE_WITH_OVERRIDES",
+      "domain": "fortress-exterior",
+      "notes": "Established 4 legs, jade pagoda, rear boiler, and exterior roof cannon. Panda head prow and open side balconies superseded by Topic 1 v4 & Topic 2 v3."
+    },
+    {
+      "id": "AB-04",
+      "path": "art-bible-assets/AB-04_grassland-battle.png",
+      "status": "REFERENCE_MOOD_ONLY",
+      "domain": "battle-mood",
+      "notes": "70/30 bright battle palette and projectile readability reference only. HUD, enemy wolf/boar troops, and missing Saucer superseded by Topic 4 & Topic 6."
+    },
+    {
+      "id": "AB-05",
+      "path": "art-bible-assets/AB-05_interior-cutaway-study.png",
+      "status": "EXPLORATORY_SUPERSEDED",
+      "domain": "interior-cutaway",
+      "notes": "Early oversized 6-leg/interior-cannon study. Superseded by topic1_exterior_vs_cutaway_v4.jpg."
+    },
+    {
+      "id": "AB-T1-V4",
+      "path": "art-bible-assets/v1.1/topic1_exterior_vs_cutaway_v4.jpg",
+      "status": "REFERENCE",
+      "domain": "fortress-grid-cutaway",
+      "notes": "Locked 1x1 square grid (6x2 starter), bronze armored prow, 4 legs, enclosed facades vs 1:1 cutaway, floor-ash destruction, Option B collapse."
+    },
+    {
+      "id": "AB-T1-GRASS",
+      "path": "art-bible-assets/v1.1/topic1_bamboo_walker_grassland_cutaway.jpg",
+      "status": "REFERENCE_WITH_OVERRIDES",
+      "domain": "interior-cutaway-mood",
+      "notes": "Interior travel cutaway mood reference. Apply v4 bronze armored prow instead of Panda head."
+    },
+    {
+      "id": "AB-T2-V3",
+      "path": "art-bible-assets/v1.1/topic2_steam_saucer_single_dock_v3.png",
+      "status": "REFERENCE",
+      "domain": "steam-saucer-docking",
+      "notes": "Locked Jade Hover-Saucer, single Pagoda Crown Command Dock (Col 3-4), rear Rooftop Crane hardpoint (Col 1-2), front Roof Cannon (Col 5-6)."
+    },
+    {
+      "id": "AB-T3",
+      "path": "art-bible-assets/v1.1/topic3_scavenging_collectors_spec.png",
+      "status": "REFERENCE",
+      "domain": "scavenging-collectors",
+      "notes": "Locked 1x1 Collection Net Room (swappable nets), 1x1 Grappling Hook Room, Rooftop Crane, and combat auto-fold state."
+    },
+    {
+      "id": "AB-T4",
+      "path": "art-bible-assets/v1.1/topic4_rat_faction_master_spec.png",
+      "status": "REFERENCE",
+      "domain": "rat-faction",
+      "notes": "Locked 2.2-head Tinkerer Rats, Pure Iron Boiler Fortress on treads/wheels, and 3 troop silhouette pairs."
+    },
+    {
+      "id": "AB-T5",
+      "path": "art-bible-assets/v1.1/topic5_parallax_destructible_terrain_spec.png",
+      "status": "REFERENCE",
+      "domain": "parallax-and-terrain",
+      "notes": "Locked L1-L6 parallax, 1x1=64x64 world units, 4 camera zooms, and 5-layer painterly destructible terrain rules."
+    },
+    {
+      "id": "AB-T6-V1",
+      "path": "art-bible-assets/v1.1/topic6_pc_steam_hud_spec_v1.png",
+      "status": "REFERENCE_WITH_OVERRIDES",
+      "domain": "pc-steam-hud",
+      "notes": "Locked minimalist dark-ink/bronze HUD with travel top bar and battle 1-8 hotkey bar. Apply v4 armored prow, single Command Dock, and omit minimap."
+    },
+    {
+      "id": "AB-02V5",
+      "path": "art-bible-assets/v1.1/AB-02v5_grassland_travel_final.png",
+      "status": "REFERENCE",
+      "domain": "biome-travel-grassland",
+      "notes": "Locked Emerald Grasslands travel master with uniform layer detail, windmills/huts, ~38% lower-left v1.1 Bamboo Walker, and 60% right collection lane."
+    },
+    {
+      "id": "AB-B02",
+      "path": "art-bible-assets/v1.1/biome_02_whispering_bamboo_travel.png",
+      "status": "REFERENCE",
+      "domain": "biome-travel-bamboo",
+      "notes": "Locked Whispering Bamboo travel master concept."
+    },
+    {
+      "id": "AB-B03",
+      "path": "art-bible-assets/v1.1/biome_03_rustwind_wasteland_travel.png",
+      "status": "REFERENCE",
+      "domain": "biome-travel-rustwind",
+      "notes": "Locked Rustwind Wasteland travel master concept (70/30 warm adventure tone)."
+    },
+    {
+      "id": "AB-B04",
+      "path": "art-bible-assets/v1.1/biome_04_frozen_iron_mountains_travel.png",
+      "status": "REFERENCE",
+      "domain": "biome-travel-frozen",
+      "notes": "Locked Frozen Iron Mountains travel master concept."
+    },
+    {
+      "id": "AB-B05",
+      "path": "art-bible-assets/v1.1/biome_05_cloud_sea_travel.png",
+      "status": "REFERENCE",
+      "domain": "biome-travel-cloud-sea",
+      "notes": "Locked Cloud Sea travel master concept."
+    }
+  ]
+}
